@@ -1841,3 +1841,8 @@ section { padding: 88px 0; }
   .ft-contact a, .ft-contact div { font-size: 14px; }
   .ft-bottom { padding-top: 16px; gap: 8px; }
 }
+
+.btn-wa { background: #25D366; color: #fff; justify-content: center; }
+.btn-wa:hover { background: #1EBE5A; }
+.btn-wa svg { width: 20px; height: 20px; flex-shrink: 0; }
+.audit-note { text-align: center; font-size: 13px; color: rgba(255,255,255,0.6); margin: 0; }
