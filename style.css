@@ -1846,3 +1846,31 @@ section { padding: 88px 0; }
 .btn-wa:hover { background: #1EBE5A; }
 .btn-wa svg { width: 20px; height: 20px; flex-shrink: 0; }
 .audit-note { text-align: center; font-size: 13px; color: rgba(255,255,255,0.6); margin: 0; }
+
+/* phone footer: same layout as desktop, scaled down */
+@media (max-width: 640px) {
+  .ft-top { grid-template-columns: 1fr; gap: 28px; }
+  .ft-brand { display: block; }
+  .ft-brand .footer-logo-img { margin-bottom: 12px; }
+  .ft-brand p { display: block; font-size: 13.5px; max-width: none; }
+  .ft-brand .footer-social { margin-top: 16px; }
+  .ft-cols { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+  .ft-cols h4 { font-size: 10.5px; letter-spacing: .05em; margin: 0 0 10px; }
+  .ft-cols ul { display: grid; gap: 8px; }
+  .ft-cols a { font-size: 12.5px; line-height: 1.35; display: block; }
+  .ft-contact { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 28px; padding: 16px 0; }
+  .ft-contact a:nth-child(2) { grid-column: auto; order: 0; }
+  .ft-contact a, .ft-contact div { font-size: 12px; line-height: 1.4; overflow-wrap: anywhere; }
+  .ft-contact span { font-size: 10.5px; }
+  .ft-bottom { flex-direction: row; justify-content: space-between; align-items: center; font-size: 11.5px; }
+  .ft-legal { gap: 12px; }
+}
+@media (max-width: 640px) {
+  .ft-cols { gap: 8px; }
+  .ft-cols h4 { font-size: 11.5px; text-transform: none; letter-spacing: 0; }
+  .ft-cols a { font-size: 12px; }
+}
+@media (max-width: 370px) {
+  .ft-cols h4 { font-size: 11px; }
+  .ft-cols a { font-size: 11.5px; }
+}
