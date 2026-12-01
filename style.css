@@ -1758,3 +1758,8 @@ section { padding: 88px 0; }
 }
 
 .hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+/* header WhatsApp button */
+.nav-cta-wa { background: #25D366; color: #fff; }
+.nav-cta-wa:hover { background: #1EBE5A; }
+.nav-cta-wa svg { width: 18px; height: 18px; flex-shrink: 0; }
