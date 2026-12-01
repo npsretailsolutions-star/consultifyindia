@@ -1783,3 +1783,11 @@ section { padding: 88px 0; }
   .hero-v2 { padding-top: 48px; }
   .svc-hero { padding-top: 36px; }
 }
+
+/* mobile: hamburger on the left, logo next to it, WhatsApp on the right */
+@media (max-width: 900px) {
+  .site-header .wrap { justify-content: flex-start; gap: 12px; }
+  .main-nav { display: contents; }
+  .nav-toggle { order: -1; }
+  .nav-cta { margin-left: auto; }
+}
